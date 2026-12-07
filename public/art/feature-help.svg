@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 240" width="412" height="240"><defs><filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="shadow" x="-25%" y="-25%" width="150%" height="170%">
+  <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#056b42" flood-opacity="0.14"/>
+</filter></defs>
+<rect width="412" height="240" fill="#fff"/>
+<radialGradient id="glow" cx="0.51" cy="0.5" r="0.36">
+  <stop offset="0" stop-color="#b8f5d6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<rect width="412" height="240" fill="url(#glow)"/>
+
+<linearGradient id="sleeveL" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#38d58a"/><stop offset="1" stop-color="#109b5d"/>
+</linearGradient>
+<linearGradient id="sleeveR" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#1bb46d"/><stop offset="0.6" stop-color="#3fdc8f"/><stop offset="1" stop-color="#16a664"/>
+</linearGradient>
+<linearGradient id="cuff" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#18a564"/><stop offset="1" stop-color="#28c47a"/>
+</linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#d4f6e6"/><stop offset="1" stop-color="#a9e6cd"/>
+</linearGradient>
+<linearGradient id="ringA" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#4fe39a"/><stop offset="0.5" stop-color="#109b5d"/><stop offset="1" stop-color="#2fcf80"/>
+</linearGradient>
+<linearGradient id="ringB" x1="1" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#9af2c4"/><stop offset="1" stop-color="#22b96f"/>
+</linearGradient>
+
+<!-- twisted ring -->
+<ellipse cx="210" cy="102" rx="64" ry="75" fill="none" stroke="#14e290" stroke-opacity="0.18" stroke-width="30" filter="url(#soft)"/>
+<ellipse cx="210" cy="102" rx="64" ry="75" fill="none" stroke="url(#ringA)" stroke-width="22"/>
+<ellipse cx="214" cy="100" rx="56" ry="68" fill="none" stroke="url(#ringB)" stroke-width="9" stroke-opacity="0.75"/>
+
+<!-- left arm -->
+<path d="M0 0C42 6 70 48 92 91L80 155C50 150 22 132 0 114Z" fill="url(#sleeveL)"/>
+<path d="M92 90L119 99L106 162L79 155Z" fill="url(#cuff)" stroke="#12985a" stroke-width="1" stroke-linejoin="round"/>
+<g transform="translate(110 128) rotate(8) scale(1.12)"><g>
+  <path d="M0 -24C10 -27 19 -27 26 -26L39 -41C42 -46 49 -45 49.5 -40C50 -36 47 -31 43 -27C39 -22 40 -18 47 -18
+    L87 -16C94 -16 95 -6 88 -5.5L92 -5C99 -5 99 5 92 5.5L88 6C95 6 95 16 88 16.5L80 17C87 17 87 26.5 79 26.5
+    L46 26C31 30 14 30 0 27Z" fill="url(#skin)" stroke="#7cc9a8" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M50 -5.5H86M51 5.5H88M49 16.5H80M24 -24C30 -18 34 -16 40 -16" fill="none" stroke="#7cc9a8" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M6 -18C14 -21 22 -21 26 -20" fill="none" stroke="#e4fbf1" stroke-width="4" stroke-linecap="round"/>
+</g></g>
+
+<!-- right arm -->
+<path d="M345 47C370 55 395 66 412 78V196C395 160 370 126 340 115Z" fill="url(#sleeveR)"/>
+<path d="M319 45L347 50L341 117L304 111Z" fill="url(#cuff)" stroke="#12985a" stroke-width="1" stroke-linejoin="round"/>
+<g transform="translate(316 80) rotate(188) scale(1.12)"><g>
+  <path d="M0 -24C10 -27 19 -27 26 -26L39 -41C42 -46 49 -45 49.5 -40C50 -36 47 -31 43 -27C39 -22 40 -18 47 -18
+    L87 -16C94 -16 95 -6 88 -5.5L92 -5C99 -5 99 5 92 5.5L88 6C95 6 95 16 88 16.5L80 17C87 17 87 26.5 79 26.5
+    L46 26C31 30 14 30 0 27Z" fill="url(#skin)" stroke="#7cc9a8" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M50 -5.5H86M51 5.5H88M49 16.5H80M24 -24C30 -18 34 -16 40 -16" fill="none" stroke="#7cc9a8" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M6 -18C14 -21 22 -21 26 -20" fill="none" stroke="#e4fbf1" stroke-width="4" stroke-linecap="round"/>
+</g></g>
+</svg>

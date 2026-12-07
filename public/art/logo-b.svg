@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23.5 13 53 72" width="53" height="72"><defs><linearGradient id="bgreen" x1="0.15" y1="0" x2="0.85" y2="1">
+  <stop offset="0" stop-color="#056b42"/><stop offset="0.5" stop-color="#109b5d"/><stop offset="1" stop-color="#14e290"/>
+</linearGradient></defs><g transform="translate(0.00 0.00) scale(1.0000)">
+  <mask id="m-solo" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+    <g fill="#fff"><path fill-rule="evenodd" d="M25.5 22.5C25.5 17.5 28.5 15 31.5 15.5C34.5 16 36.5 18.5 36.5 22.5V43C40.5 39.6 46 38 52 38C64.2 38 74 47.8 74 60S64.2 82 52 82C37.6 82 25.5 72.5 25.5 59ZM40.8 61.2a11.2 11.4 0 1 0 22.4 0a11.2 11.4 0 1 0 -22.4 0z"/></g><path d="M67.4 64.5C65.4 73.2 60.6 78.8 53 82.6" fill="none" stroke="#000" stroke-width="2.3" stroke-linecap="round"/>
+  </mask>
+  <rect width="100" height="100" fill="url(#bgreen)" mask="url(#m-solo)"/>
+</g></svg>

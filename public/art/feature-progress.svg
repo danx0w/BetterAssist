@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 240" width="412" height="240"><defs><filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="shadow" x="-25%" y="-25%" width="150%" height="170%">
+  <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#056b42" flood-opacity="0.14"/>
+</filter><linearGradient id="bgreen" x1="0.15" y1="0" x2="0.85" y2="1">
+  <stop offset="0" stop-color="#056b42"/><stop offset="0.5" stop-color="#109b5d"/><stop offset="1" stop-color="#14e290"/>
+</linearGradient></defs>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.6">
+  <stop offset="0" stop-color="#dcf8e9"/><stop offset="1" stop-color="#fff"/>
+</radialGradient>
+<rect width="412" height="240" fill="url(#glow)"/>
+
+<!-- back bar-chart panel -->
+<rect x="52" y="27" width="101" height="87" rx="8" fill="#effbf5" stroke="#cdeedc" stroke-width="1.2"/>
+<rect x="67" y="38" width="36" height="3.6" rx="1.8" fill="#c4ebd5"/>
+<rect x="67" y="46" width="24" height="3.6" rx="1.8" fill="#d6f2e3"/>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fcf80"/><stop offset="1" stop-color="#109b5d"/></linearGradient>
+<rect x="68" y="80" width="10" height="20" rx="1.5" fill="#bfead3"/>
+<rect x="85" y="65" width="10" height="35" rx="1.5" fill="#bfead3"/>
+<rect x="102" y="75" width="10" height="25" rx="1.5" fill="#bfead3"/>
+<rect x="119" y="54" width="10" height="46" rx="1.5" fill="url(#bar)"/>
+
+<!-- main chart panel -->
+<rect x="137" y="47" width="195" height="140" rx="8" fill="#fff" filter="url(#shadow)"/>
+<rect x="154" y="65" width="72" height="5" rx="2.5" fill="#bfead3"/>
+<rect x="154" y="78" width="48" height="5" rx="2.5" fill="#d4f2e2"/>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#14e290" stop-opacity="0.32"/><stop offset="1" stop-color="#14e290" stop-opacity="0"/>
+</linearGradient>
+<path d="M155 148C163 128 175 118 186 126S199 147 208 145S228 92 239 91S260 122 272 121S296 90 316 87V172H155Z" fill="url(#area)"/>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#6fdca5"/><stop offset="1" stop-color="#35c77e"/>
+</linearGradient>
+<path d="M155 148C163 128 175 118 186 126S199 147 208 145S228 92 239 91S260 122 272 121S296 90 316 87" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="239" cy="91" r="4" fill="#109b5d" stroke="#fff" stroke-width="1.5"/>
+<circle cx="272" cy="121" r="4" fill="#109b5d" stroke="#fff" stroke-width="1.5"/>
+
+<g>
+  <linearGradient id="ct-a" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#34d68a"/><stop offset="1" stop-color="#109b5d"/>
+  </linearGradient>
+  <rect x="306" y="28" width="50" height="49" rx="11" fill="#056b42" opacity="0.22" filter="url(#soft)"/>
+  <rect x="306" y="25" width="50" height="49" rx="11" fill="url(#ct-a)"/>
+  <rect x="306.5" y="25.5" width="49" height="48" rx="10.5" fill="none" stroke="#fff" stroke-opacity="0.25"/>
+  <path d="M320.0 50.5l7.5 7.3 15.0-15.2" fill="none" stroke="#fff"
+    stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g>
+  <linearGradient id="ct-b" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#34d68a"/><stop offset="1" stop-color="#109b5d"/>
+  </linearGradient>
+  <rect x="105" y="139" width="39" height="39" rx="9" fill="#056b42" opacity="0.22" filter="url(#soft)"/>
+  <rect x="105" y="136" width="39" height="39" rx="9" fill="url(#ct-b)"/>
+  <rect x="105.5" y="136.5" width="38" height="38" rx="8.5" fill="none" stroke="#fff" stroke-opacity="0.25"/>
+  <path d="M115.9 156.3l5.8 5.8 11.7-12.1" fill="none" stroke="#fff"
+    stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+
+<!-- b badge -->
+<linearGradient id="badge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1fcf6"/><stop offset="1" stop-color="#d4f6e4"/></linearGradient>
+<rect x="299" y="148" width="57" height="58" rx="12" fill="url(#badge)" filter="url(#shadow)"/>
+<rect x="299.5" y="148.5" width="56" height="57" rx="11.5" fill="none" stroke="#fff" stroke-width="1.2"/>
+<g transform="translate(302.00 150.00) scale(0.5400)">
+  <mask id="m-pb" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+    <g fill="#fff"><path fill-rule="evenodd" d="M25.5 22.5C25.5 17.5 28.5 15 31.5 15.5C34.5 16 36.5 18.5 36.5 22.5V43C40.5 39.6 46 38 52 38C64.2 38 74 47.8 74 60S64.2 82 52 82C37.6 82 25.5 72.5 25.5 59ZM40.8 61.2a11.2 11.4 0 1 0 22.4 0a11.2 11.4 0 1 0 -22.4 0z"/></g><path d="M67.4 64.5C65.4 73.2 60.6 78.8 53 82.6" fill="none" stroke="#000" stroke-width="2.3" stroke-linecap="round"/>
+  </mask>
+  <rect width="100" height="100" fill="url(#bgreen)" mask="url(#m-pb)"/>
+</g>
+</svg>

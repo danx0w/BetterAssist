@@ -1,0 +1,21 @@
+#!/bin/zsh
+# Build better assist and copy it to a Raspberry Pi that serves it privately over Tailscale.
+# Your Pi's SSH address and the app's https address go in .env.local (not committed), e.g.
+#   BA_PI=user@pi-host
+#   VITE_APP_URL=https://better-assist.your-tailnet.ts.net
+# The Pi keeps its own push key, saved logins and database: those files are never copied or overwritten.
+set -e
+ROOT="${0:A:h}"
+[[ -f "$ROOT/.env.local" ]] && source "$ROOT/.env.local"
+PI="${PI:-${BA_PI:?Set BA_PI=user@host in .env.local}}"
+(cd "$ROOT" && npm run build >/dev/null)
+rsync -az --delete --exclude .venv --exclude __pycache__ --exclude tests --exclude '*.log' --exclude '.env' \
+  --exclude '.*.sqlite3' --exclude '.*.sqlite3-*' --exclude '.push-vapid.json' --exclude '.ta-secret.key' \
+  "$ROOT/backend/" "${PI}:better-assist/backend/"
+rsync -az --delete "$ROOT/dist/" "${PI}:better-assist/dist/"
+ssh -t "$PI" 'cd ~/better-assist/backend && .venv/bin/pip install -q -r requirements.txt && sudo systemctl restart better-assist && sleep 3 && systemctl is-active better-assist'
+# Check the Pi really has this build.
+here=$(cd "$ROOT" && cat backend/server.py dist/index.html | shasum -a 256 | cut -c1-16)
+there=$(ssh "$PI" 'cd ~/better-assist && cat backend/server.py dist/index.html | sha256sum | cut -c1-16')
+[[ "$here" == "$there" ]] || { echo "The Pi's files don't match this build." >&2; exit 1; }
+echo "Updated: ${VITE_APP_URL:-the Pi}"

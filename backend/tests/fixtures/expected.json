@@ -1,0 +1,306 @@
+{
+ "list": [
+  {
+   "id": "123456",
+   "code": "MCR3U1-01",
+   "name": "Functions",
+   "block": "P1",
+   "room": "204",
+   "start": "2026-09-03",
+   "end": "2027-01-31",
+   "dropped": false,
+   "mark": 87.4,
+   "midterm": null,
+   "final": null,
+   "markNote": "",
+   "assignments": null,
+   "weights": null
+  },
+  {
+   "id": null,
+   "code": "ENG3U1-02",
+   "name": "English",
+   "block": "P2",
+   "room": "118",
+   "start": "2026-09-03",
+   "end": "2027-01-31",
+   "dropped": false,
+   "mark": null,
+   "midterm": null,
+   "final": null,
+   "markNote": "Please see teacher for current status regarding achievement in the course",
+   "assignments": null,
+   "weights": null
+  },
+  {
+   "id": null,
+   "code": "SCH3U1-01",
+   "name": "Chemistry",
+   "block": "P3",
+   "room": "301",
+   "start": "2026-02-03",
+   "end": "2026-06-26",
+   "dropped": false,
+   "mark": null,
+   "midterm": 78,
+   "final": 82,
+   "markNote": "",
+   "assignments": null,
+   "weights": null
+  },
+  {
+   "id": null,
+   "code": "FSF3U1-01",
+   "name": "Core French",
+   "block": "P4",
+   "room": "12",
+   "start": "2026-09-03",
+   "end": "2026-09-20",
+   "dropped": true,
+   "mark": null,
+   "midterm": null,
+   "final": null,
+   "markNote": "",
+   "assignments": null,
+   "weights": null
+  }
+ ],
+ "report": {
+  "assignments": [
+   {
+    "name": "Unit 1 Test",
+    "feedback": "Great work on the proofs.",
+    "marks": [
+     {
+      "category": "K",
+      "get": 18,
+      "total": 20,
+      "weight": 4
+     },
+     {
+      "category": "T",
+      "get": 8,
+      "total": 10,
+      "weight": 2
+     },
+     {
+      "category": "C",
+      "get": 4.5,
+      "total": 5,
+      "weight": 0
+     },
+     {
+      "category": "A",
+      "get": 9,
+      "total": 10,
+      "weight": 3
+     },
+     {
+      "category": "A",
+      "get": 7,
+      "total": 10,
+      "weight": 1
+     }
+    ]
+   },
+   {
+    "name": "Quiz 1",
+    "feedback": "",
+    "marks": [
+     {
+      "category": "T",
+      "get": null,
+      "total": 10,
+      "weight": 1
+     }
+    ]
+   },
+   {
+    "name": "Quiz 1 (2)",
+    "feedback": "",
+    "marks": [
+     {
+      "category": "K",
+      "get": 5,
+      "total": 5,
+      "weight": 1
+     }
+    ]
+   }
+  ],
+  "weights": [
+   {
+    "category": "K",
+    "weight": 30,
+    "courseWeight": 21,
+    "achievement": 90
+   },
+   {
+    "category": "T",
+    "weight": 20,
+    "courseWeight": 14,
+    "achievement": 80
+   },
+   {
+    "category": "C",
+    "weight": 20,
+    "courseWeight": 14,
+    "achievement": 90
+   },
+   {
+    "category": "A",
+    "weight": 30,
+    "courseWeight": 21,
+    "achievement": 85
+   },
+   {
+    "category": "O",
+    "weight": 0,
+    "courseWeight": 0,
+    "achievement": null
+   },
+   {
+    "category": "F",
+    "weight": null,
+    "courseWeight": 30,
+    "achievement": null
+   }
+  ],
+  "format": "categories"
+ },
+ "oe": {
+  "assignments": [
+   {
+    "name": "Quest 1",
+    "feedback": "Nice work",
+    "marks": [
+     {
+      "category": "O",
+      "get": 21.5,
+      "total": 24,
+      "weight": 2,
+      "expectation": "C2"
+     },
+     {
+      "category": "O",
+      "get": 20,
+      "total": 22,
+      "weight": 2,
+      "expectation": "C3"
+     }
+    ]
+   },
+   {
+    "name": "Formative quiz",
+    "feedback": "",
+    "marks": [
+     {
+      "category": "O",
+      "get": 9,
+      "total": 10,
+      "weight": 0,
+      "expectation": "B1"
+     }
+    ]
+   },
+   {
+    "name": "Lab report",
+    "feedback": "",
+    "marks": [
+     {
+      "category": "O",
+      "get": null,
+      "total": 13,
+      "weight": 2,
+      "expectation": "B2"
+     }
+    ]
+   }
+  ],
+  "weights": [
+   {
+    "category": "O",
+    "weight": 100,
+    "courseWeight": 65,
+    "achievement": 87.4
+   },
+   {
+    "category": "F",
+    "weight": null,
+    "courseWeight": 35,
+    "achievement": null
+   }
+  ],
+  "format": "expectations"
+ },
+ "oeViaReport": {
+  "assignments": [
+   {
+    "name": "Quest 1",
+    "feedback": "Nice work",
+    "marks": [
+     {
+      "category": "O",
+      "get": 21.5,
+      "total": 24,
+      "weight": 2,
+      "expectation": "C2"
+     },
+     {
+      "category": "O",
+      "get": 20,
+      "total": 22,
+      "weight": 2,
+      "expectation": "C3"
+     }
+    ]
+   },
+   {
+    "name": "Formative quiz",
+    "feedback": "",
+    "marks": [
+     {
+      "category": "O",
+      "get": 9,
+      "total": 10,
+      "weight": 0,
+      "expectation": "B1"
+     }
+    ]
+   },
+   {
+    "name": "Lab report",
+    "feedback": "",
+    "marks": [
+     {
+      "category": "O",
+      "get": null,
+      "total": 13,
+      "weight": 2,
+      "expectation": "B2"
+     }
+    ]
+   }
+  ],
+  "weights": [
+   {
+    "category": "O",
+    "weight": 100,
+    "courseWeight": 65,
+    "achievement": 87.4
+   },
+   {
+    "category": "F",
+    "weight": null,
+    "courseWeight": 35,
+    "achievement": null
+   }
+  ],
+  "format": "expectations"
+ },
+ "empty": {
+  "assignments": [],
+  "weights": [],
+  "format": "categories"
+ }
+}

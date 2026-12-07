@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><defs></defs><g transform="translate(0.00 0.00) scale(1.0000)">
+  <defs>
+    <linearGradient id="ib-logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a7a4d"/>
+      <stop offset="0.4" stop-color="#0f9a5c"/>
+      <stop offset="0.75" stop-color="#1ec474"/>
+      <stop offset="1" stop-color="#4fe3b0"/>
+    </linearGradient>
+    <radialGradient id="ih-logo" cx="0.95" cy="0.98" r="0.55">
+      <stop offset="0" stop-color="#8cf7dc" stop-opacity="1"/>
+      <stop offset="1" stop-color="#8ff5d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iw-logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e2fbef"/>
+    </linearGradient>
+    <clipPath id="ic-logo"><rect width="100" height="100" rx="23"/></clipPath>
+  </defs>
+  <g clip-path="url(#ic-logo)">
+    <rect width="100" height="100" fill="url(#ib-logo)"/>
+    <rect width="100" height="100" fill="url(#ih-logo)"/>
+    <path d="M0 0H100V30C66 44 30 47 0 40Z" fill="#fff" opacity="0.09"/>
+    <path d="M-10 84C30 66 64 74 110 56V110H-10Z" fill="#fff" opacity="0.05"/>
+  </g>
+  <rect x="0.5" y="0.5" width="99" height="99" rx="22.5" fill="none" stroke="#fff" stroke-opacity="0.25"/>
+  <g transform="translate(0.00 0.00) scale(1.0000)">
+  <mask id="m-logo-b" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+    <g fill="#fff"><path fill-rule="evenodd" d="M25.5 22.5C25.5 17.5 28.5 15 31.5 15.5C34.5 16 36.5 18.5 36.5 22.5V43C40.5 39.6 46 38 52 38C64.2 38 74 47.8 74 60S64.2 82 52 82C37.6 82 25.5 72.5 25.5 59ZM40.8 61.2a11.2 11.4 0 1 0 22.4 0a11.2 11.4 0 1 0 -22.4 0z"/></g><path d="M67.4 64.5C65.4 73.2 60.6 78.8 53 82.6" fill="none" stroke="#000" stroke-width="2.3" stroke-linecap="round"/>
+  </mask>
+  <rect width="100" height="100" fill="url(#iw-logo)" mask="url(#m-logo-b)"/>
+</g>
+</g></svg>
