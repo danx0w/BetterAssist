@@ -2,6 +2,14 @@
 
 A cleaner, phone-friendly way to check your YRDSB TeachAssist marks. Not affiliated with YRDSB or TeachAssist.
 
+<p align="center">
+  <img src="docs/screenshots/home.png" width="200" alt="Home screen with course marks">
+  <img src="docs/screenshots/course.png" width="200" alt="A course with category marks and a chart">
+  <img src="docs/screenshots/home-dark.png" width="200" alt="Home screen in dark mode">
+  <img src="docs/screenshots/settings-dark.png" width="200" alt="Settings in dark mode">
+</p>
+<p align="center"><sub>Screenshots use made-up marks.</sub></p>
+
 - Course marks, category breakdowns and charts, worked out the same way TeachAssist does
 - Works on iPhone as a home-screen app, in light or dark
 - Optional phone notifications when a new mark is posted or a course mark changes
