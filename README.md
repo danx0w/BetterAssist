@@ -41,3 +41,7 @@ VITE_APP_URL=https://better-assist.your-tailnet.ts.net
 Then run `./deploy-pi`. On the Pi, run `backend/server.py` from the venv as a service with `BA_DIST` pointing at the
 built `dist/` folder. The Pi makes its own push key, encryption key and database the first time it runs. They are
 never copied from or to your computer.
+
+## License
+
+[MIT](LICENSE)
